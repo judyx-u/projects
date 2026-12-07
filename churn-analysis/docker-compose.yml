@@ -1,0 +1,21 @@
+services:
+  flask-api:
+    build: .
+    ports:
+      - "5002:5002"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5002/health')"]
+      interval: 10s
+      retries: 5
+
+  streamlit-ui:
+    build:
+      context: .
+      dockerfile: ui/Dockerfile
+    ports:
+      - "8503:8503"
+    environment:
+      - API_URL=http://flask-api:5002
+    depends_on:
+      flask-api:
+        condition: service_healthy

@@ -1,0 +1,100 @@
+TOOL BATTLE (MLWEU 2026) - FAKE NEWS DETECTION REPORT
+Approach: classical ML (TF-IDF + metadata logistic regression, gradient boosting, rank blend)
+
+1. TOOLS
+- Python 3.13, scikit-learn 1.8, pandas, numpy, scipy. CPU only, no GPU, no external data.
+- Code written with an AI coding assistant (Claude Code); full pipeline is one script (train.py),
+  runs end to end in about 2 minutes on a laptop.
+- No LLM was used as a classifier and no pretrained language model was used.
+
+2. DATA
+- train.csv: 10,000 rows, test.csv: 1,000 rows. Target: label (1 = fake), fake rate in train 61.4%.
+- Columns: statement, date, subject, speaker, speaker_description, state_info, context.
+- Checks: 81.5% of test speakers also occur in train; train years 2000-2023, test 2007-2023
+  (same period, so a random stratified split is a fair proxy for the test set);
+  4 test statements also appear verbatim in train (left untouched, no special handling).
+
+3. PREPROCESSING AND FEATURES
+- Missing text -> empty string; date parsed into year / month / day of week.
+- Context normalised (lower-case, leading article removed); first subject tag extracted.
+- Sparse features (for the linear model):
+  * statement: word TF-IDF (1-2 grams, sublinear tf) and char_wb TF-IDF (2-5 grams)
+  * subject: bag of tags split on ";"
+  * context and speaker_description: word TF-IDF (1-2 grams)
+  * one-hot: speaker, state_info, year, month (rare categories grouped)
+- Dense features (for the boosting model):
+  * handcrafted statement statistics: length, word count, digits, %, $, quotes, "!", "?",
+    capital-letter ratio, ALL-CAPS words, starts with "Says", number of subject tags,
+    description length, missing-state flag, year / month / day of week
+  * target encoding of speaker, state, context, year, first subject
+  * 40 SVD components of the statement TF-IDF (LSA)
+  * a stacked text score: out-of-fold probability from a logistic regression on
+    statement + subject TF-IDF
+
+4. MODELS
+A. Logistic regression (liblinear, C=3) on all sparse blocks.
+B. HistGradientBoostingClassifier (lr 0.04, max 400 iters, 15 leaves, min 30 samples per leaf,
+   L2=1, 60% feature subsampling, early stopping on an internal 15% split) on dense features.
+C. Final prediction = average of the within-set ranks of A and B (equal weights, not tuned).
+   Only the ordering matters for ROC-AUC, so rank averaging avoids calibration mismatch
+   between the two models. Output values are rank-based scores in [0,1], higher = more
+   likely fake; they are not calibrated probabilities.
+
+5. VALIDATION (5-fold stratified CV on train, seed 42, out-of-fold ROC-AUC)
+  LR, statement word TF-IDF only          0.8082  (fold mean 0.8085 +/- 0.0058)
+  LR, statement word + char TF-IDF        0.8071  (0.8073 +/- 0.0044)
+  LR, metadata only (no statement text)   0.8400  (0.8400 +/- 0.0055)
+  A. LR, all features                     0.8578  (0.8579 +/- 0.0042)
+  B. Gradient boosting                    0.8609  (0.8610 +/- 0.0031)
+  C. Rank blend A+B (final)               0.8654 +/- 0.0038 (mean of per-fold AUC)
+Extra check - temporal holdout (train on oldest 80%, validate on newest 20%):
+  A 0.9191, B 0.9277, blend 0.9290.
+
+6. LEAKAGE CONTROL
+- Every fitted object (TF-IDF vocabularies and IDF, SVD, one-hot categories, target encoder,
+  stacked text model) is fitted inside the training part of each CV fold only and then applied
+  to the validation fold.
+- Target encoding uses sklearn TargetEncoder, which cross-fits internally (5 inner folds), so a
+  training row never sees its own label. The stacked text score is likewise produced out-of-fold
+  with a separate inner 5-fold split.
+- Blend weights are fixed at 0.5/0.5 and model hyperparameters were set once, not searched on
+  the validation folds, so the reported CV numbers are not tuned on themselves. They were,
+  however, looked at during a single run and only one configuration was tried.
+- The original LIAR2 dataset is public and contains labels for these statements. It was NOT
+  downloaded or used in any way; only the competition train.csv was used for training.
+- Test data was used only for prediction (no pseudo-labelling, no fitting of vectorizers on test).
+
+7. ANALYSIS AND INTERPRETATION
+- Metadata is more informative than the statement itself: metadata-only LR (0.840) beats
+  text-only LR (0.807). Who said it and where (speaker, context such as "a Facebook post",
+  subject tags such as "facebook fact-checks") carry a strong prior, because viral social media
+  posts are fact-checked mostly when they are suspicious, while politicians' statements are
+  more mixed. The model therefore learns source credibility at least as much as linguistic
+  cues, and it should not be read as a detector of falsehood from wording alone.
+- Text and metadata are complementary: combining them adds about +0.018 AUC over metadata only.
+- Character n-grams added nothing over word n-grams for the text-only model (0.807 vs 0.808,
+  within fold noise); they are kept in the full model but are not a proven gain.
+- Boosting is slightly better than the linear model (0.861 vs 0.858), a difference of roughly
+  one fold standard deviation. The blend gain (+0.0045 over B) is consistent across folds, and
+  the two models are correlated at 0.90 on test, so the diversity is modest.
+- The temporal holdout score (0.93) is much higher than random CV (0.865). This is not a sign
+  of a better model: the newest period is dominated by social media posts that are almost
+  always labelled fake, so the class structure is easier there. Since the test set spans
+  2007-2023 like the training set, the random-CV figure (about 0.865) is the realistic
+  expectation for the leaderboard, not 0.93.
+- Expected test ROC-AUC: about 0.86-0.87; with only 1,000 test rows the sampling noise is
+  around +/- 0.01.
+
+8. LIMITATIONS AND WHAT WAS NOT DONE
+- No transformer embeddings or fine-tuning (no GPU / no deep learning libraries in the
+  environment) and no LLM zero-shot scoring; these may add signal on the statement text.
+- No hyperparameter search and no multi-seed averaging; a single configuration was run.
+- Speaker-based features do not help for the 18.5% of test speakers unseen in train; for those
+  rows the model falls back on text, context and subject.
+- Ablation of individual handcrafted features and of the boosting inputs was not performed, so
+  their separate contribution is unknown.
+
+9. FINAL SOLUTION
+Rank average of (A) logistic regression on TF-IDF text + one-hot metadata and (B) gradient
+boosting on target-encoded metadata, handcrafted statistics, LSA components and a stacked text
+score, both refitted on all 10,000 training rows. Validation ROC-AUC 0.865 (5-fold CV).

@@ -1,0 +1,1409 @@
+level,name,date,onpromotion
+total,Уся мережа,2017-08-16,30539
+total,Уся мережа,2017-08-17,7505
+total,Уся мережа,2017-08-18,13777
+total,Уся мережа,2017-08-19,8614
+total,Уся мережа,2017-08-20,9513
+total,Уся мережа,2017-08-21,8100
+total,Уся мережа,2017-08-22,10295
+total,Уся мережа,2017-08-23,16500
+total,Уся мережа,2017-08-24,8268
+total,Уся мережа,2017-08-25,13991
+total,Уся мережа,2017-08-26,9061
+total,Уся мережа,2017-08-27,10297
+total,Уся мережа,2017-08-28,8489
+total,Уся мережа,2017-08-29,10876
+total,Уся мережа,2017-08-30,21491
+total,Уся мережа,2017-08-31,11281
+family,AUTOMOTIVE,2017-08-16,0
+family,AUTOMOTIVE,2017-08-17,0
+family,AUTOMOTIVE,2017-08-18,0
+family,AUTOMOTIVE,2017-08-19,0
+family,AUTOMOTIVE,2017-08-20,1
+family,AUTOMOTIVE,2017-08-21,0
+family,AUTOMOTIVE,2017-08-22,0
+family,AUTOMOTIVE,2017-08-23,0
+family,AUTOMOTIVE,2017-08-24,1
+family,AUTOMOTIVE,2017-08-25,0
+family,AUTOMOTIVE,2017-08-26,1
+family,AUTOMOTIVE,2017-08-27,0
+family,AUTOMOTIVE,2017-08-28,2
+family,AUTOMOTIVE,2017-08-29,0
+family,AUTOMOTIVE,2017-08-30,7
+family,AUTOMOTIVE,2017-08-31,7
+family,BABY CARE,2017-08-16,0
+family,BABY CARE,2017-08-17,0
+family,BABY CARE,2017-08-18,0
+family,BABY CARE,2017-08-19,1
+family,BABY CARE,2017-08-20,0
+family,BABY CARE,2017-08-21,0
+family,BABY CARE,2017-08-22,0
+family,BABY CARE,2017-08-23,0
+family,BABY CARE,2017-08-24,0
+family,BABY CARE,2017-08-25,0
+family,BABY CARE,2017-08-26,0
+family,BABY CARE,2017-08-27,0
+family,BABY CARE,2017-08-28,0
+family,BABY CARE,2017-08-29,0
+family,BABY CARE,2017-08-30,0
+family,BABY CARE,2017-08-31,0
+family,BEAUTY,2017-08-16,108
+family,BEAUTY,2017-08-17,46
+family,BEAUTY,2017-08-18,48
+family,BEAUTY,2017-08-19,54
+family,BEAUTY,2017-08-20,51
+family,BEAUTY,2017-08-21,53
+family,BEAUTY,2017-08-22,48
+family,BEAUTY,2017-08-23,47
+family,BEAUTY,2017-08-24,25
+family,BEAUTY,2017-08-25,32
+family,BEAUTY,2017-08-26,32
+family,BEAUTY,2017-08-27,36
+family,BEAUTY,2017-08-28,30
+family,BEAUTY,2017-08-29,29
+family,BEAUTY,2017-08-30,29
+family,BEAUTY,2017-08-31,30
+family,BEVERAGES,2017-08-16,1706
+family,BEVERAGES,2017-08-17,1013
+family,BEVERAGES,2017-08-18,1014
+family,BEVERAGES,2017-08-19,1091
+family,BEVERAGES,2017-08-20,1111
+family,BEVERAGES,2017-08-21,1044
+family,BEVERAGES,2017-08-22,979
+family,BEVERAGES,2017-08-23,1248
+family,BEVERAGES,2017-08-24,1423
+family,BEVERAGES,2017-08-25,1511
+family,BEVERAGES,2017-08-26,1532
+family,BEVERAGES,2017-08-27,1599
+family,BEVERAGES,2017-08-28,1469
+family,BEVERAGES,2017-08-29,1433
+family,BEVERAGES,2017-08-30,2324
+family,BEVERAGES,2017-08-31,1884
+family,BOOKS,2017-08-16,0
+family,BOOKS,2017-08-17,0
+family,BOOKS,2017-08-18,0
+family,BOOKS,2017-08-19,0
+family,BOOKS,2017-08-20,0
+family,BOOKS,2017-08-21,0
+family,BOOKS,2017-08-22,0
+family,BOOKS,2017-08-23,0
+family,BOOKS,2017-08-24,0
+family,BOOKS,2017-08-25,0
+family,BOOKS,2017-08-26,0
+family,BOOKS,2017-08-27,0
+family,BOOKS,2017-08-28,0
+family,BOOKS,2017-08-29,0
+family,BOOKS,2017-08-30,0
+family,BOOKS,2017-08-31,0
+family,BREAD/BAKERY,2017-08-16,753
+family,BREAD/BAKERY,2017-08-17,440
+family,BREAD/BAKERY,2017-08-18,495
+family,BREAD/BAKERY,2017-08-19,503
+family,BREAD/BAKERY,2017-08-20,1728
+family,BREAD/BAKERY,2017-08-21,514
+family,BREAD/BAKERY,2017-08-22,522
+family,BREAD/BAKERY,2017-08-23,610
+family,BREAD/BAKERY,2017-08-24,346
+family,BREAD/BAKERY,2017-08-25,355
+family,BREAD/BAKERY,2017-08-26,364
+family,BREAD/BAKERY,2017-08-27,1811
+family,BREAD/BAKERY,2017-08-28,389
+family,BREAD/BAKERY,2017-08-29,344
+family,BREAD/BAKERY,2017-08-30,502
+family,BREAD/BAKERY,2017-08-31,414
+family,CELEBRATION,2017-08-16,0
+family,CELEBRATION,2017-08-17,1
+family,CELEBRATION,2017-08-18,0
+family,CELEBRATION,2017-08-19,2
+family,CELEBRATION,2017-08-20,0
+family,CELEBRATION,2017-08-21,0
+family,CELEBRATION,2017-08-22,1
+family,CELEBRATION,2017-08-23,1
+family,CELEBRATION,2017-08-24,0
+family,CELEBRATION,2017-08-25,1
+family,CELEBRATION,2017-08-26,0
+family,CELEBRATION,2017-08-27,0
+family,CELEBRATION,2017-08-28,0
+family,CELEBRATION,2017-08-29,2
+family,CELEBRATION,2017-08-30,11
+family,CELEBRATION,2017-08-31,8
+family,CLEANING,2017-08-16,1452
+family,CLEANING,2017-08-17,725
+family,CLEANING,2017-08-18,784
+family,CLEANING,2017-08-19,867
+family,CLEANING,2017-08-20,854
+family,CLEANING,2017-08-21,812
+family,CLEANING,2017-08-22,765
+family,CLEANING,2017-08-23,876
+family,CLEANING,2017-08-24,807
+family,CLEANING,2017-08-25,805
+family,CLEANING,2017-08-26,915
+family,CLEANING,2017-08-27,931
+family,CLEANING,2017-08-28,890
+family,CLEANING,2017-08-29,870
+family,CLEANING,2017-08-30,1390
+family,CLEANING,2017-08-31,1091
+family,DAIRY,2017-08-16,4577
+family,DAIRY,2017-08-17,663
+family,DAIRY,2017-08-18,866
+family,DAIRY,2017-08-19,897
+family,DAIRY,2017-08-20,887
+family,DAIRY,2017-08-21,860
+family,DAIRY,2017-08-22,873
+family,DAIRY,2017-08-23,3471
+family,DAIRY,2017-08-24,463
+family,DAIRY,2017-08-25,514
+family,DAIRY,2017-08-26,544
+family,DAIRY,2017-08-27,570
+family,DAIRY,2017-08-28,554
+family,DAIRY,2017-08-29,630
+family,DAIRY,2017-08-30,3349
+family,DAIRY,2017-08-31,739
+family,DELI,2017-08-16,975
+family,DELI,2017-08-17,349
+family,DELI,2017-08-18,2982
+family,DELI,2017-08-19,411
+family,DELI,2017-08-20,425
+family,DELI,2017-08-21,408
+family,DELI,2017-08-22,403
+family,DELI,2017-08-23,416
+family,DELI,2017-08-24,405
+family,DELI,2017-08-25,2909
+family,DELI,2017-08-26,434
+family,DELI,2017-08-27,430
+family,DELI,2017-08-28,400
+family,DELI,2017-08-29,403
+family,DELI,2017-08-30,549
+family,DELI,2017-08-31,450
+family,EGGS,2017-08-16,56
+family,EGGS,2017-08-17,28
+family,EGGS,2017-08-18,741
+family,EGGS,2017-08-19,28
+family,EGGS,2017-08-20,27
+family,EGGS,2017-08-21,406
+family,EGGS,2017-08-22,26
+family,EGGS,2017-08-23,29
+family,EGGS,2017-08-24,27
+family,EGGS,2017-08-25,750
+family,EGGS,2017-08-26,28
+family,EGGS,2017-08-27,27
+family,EGGS,2017-08-28,392
+family,EGGS,2017-08-29,27
+family,EGGS,2017-08-30,52
+family,EGGS,2017-08-31,43
+family,FROZEN FOODS,2017-08-16,54
+family,FROZEN FOODS,2017-08-17,2
+family,FROZEN FOODS,2017-08-18,6
+family,FROZEN FOODS,2017-08-19,362
+family,FROZEN FOODS,2017-08-20,1
+family,FROZEN FOODS,2017-08-21,0
+family,FROZEN FOODS,2017-08-22,0
+family,FROZEN FOODS,2017-08-23,4
+family,FROZEN FOODS,2017-08-24,2
+family,FROZEN FOODS,2017-08-25,8
+family,FROZEN FOODS,2017-08-26,379
+family,FROZEN FOODS,2017-08-27,0
+family,FROZEN FOODS,2017-08-28,1
+family,FROZEN FOODS,2017-08-29,38
+family,FROZEN FOODS,2017-08-30,64
+family,FROZEN FOODS,2017-08-31,47
+family,GROCERY I,2017-08-16,4279
+family,GROCERY I,2017-08-17,2330
+family,GROCERY I,2017-08-18,2460
+family,GROCERY I,2017-08-19,2528
+family,GROCERY I,2017-08-20,2533
+family,GROCERY I,2017-08-21,2484
+family,GROCERY I,2017-08-22,2341
+family,GROCERY I,2017-08-23,2584
+family,GROCERY I,2017-08-24,2830
+family,GROCERY I,2017-08-25,2906
+family,GROCERY I,2017-08-26,3076
+family,GROCERY I,2017-08-27,3063
+family,GROCERY I,2017-08-28,2979
+family,GROCERY I,2017-08-29,2903
+family,GROCERY I,2017-08-30,5422
+family,GROCERY I,2017-08-31,4455
+family,GROCERY II,2017-08-16,0
+family,GROCERY II,2017-08-17,0
+family,GROCERY II,2017-08-18,1
+family,GROCERY II,2017-08-19,0
+family,GROCERY II,2017-08-20,88
+family,GROCERY II,2017-08-21,0
+family,GROCERY II,2017-08-22,0
+family,GROCERY II,2017-08-23,0
+family,GROCERY II,2017-08-24,0
+family,GROCERY II,2017-08-25,0
+family,GROCERY II,2017-08-26,0
+family,GROCERY II,2017-08-27,75
+family,GROCERY II,2017-08-28,0
+family,GROCERY II,2017-08-29,0
+family,GROCERY II,2017-08-30,8
+family,GROCERY II,2017-08-31,1
+family,HARDWARE,2017-08-16,0
+family,HARDWARE,2017-08-17,1
+family,HARDWARE,2017-08-18,0
+family,HARDWARE,2017-08-19,0
+family,HARDWARE,2017-08-20,1
+family,HARDWARE,2017-08-21,0
+family,HARDWARE,2017-08-22,0
+family,HARDWARE,2017-08-23,0
+family,HARDWARE,2017-08-24,1
+family,HARDWARE,2017-08-25,0
+family,HARDWARE,2017-08-26,0
+family,HARDWARE,2017-08-27,0
+family,HARDWARE,2017-08-28,0
+family,HARDWARE,2017-08-29,0
+family,HARDWARE,2017-08-30,0
+family,HARDWARE,2017-08-31,0
+family,HOME AND KITCHEN I,2017-08-16,111
+family,HOME AND KITCHEN I,2017-08-17,29
+family,HOME AND KITCHEN I,2017-08-18,38
+family,HOME AND KITCHEN I,2017-08-19,39
+family,HOME AND KITCHEN I,2017-08-20,36
+family,HOME AND KITCHEN I,2017-08-21,31
+family,HOME AND KITCHEN I,2017-08-22,27
+family,HOME AND KITCHEN I,2017-08-23,26
+family,HOME AND KITCHEN I,2017-08-24,38
+family,HOME AND KITCHEN I,2017-08-25,29
+family,HOME AND KITCHEN I,2017-08-26,55
+family,HOME AND KITCHEN I,2017-08-27,30
+family,HOME AND KITCHEN I,2017-08-28,24
+family,HOME AND KITCHEN I,2017-08-29,35
+family,HOME AND KITCHEN I,2017-08-30,60
+family,HOME AND KITCHEN I,2017-08-31,47
+family,HOME AND KITCHEN II,2017-08-16,320
+family,HOME AND KITCHEN II,2017-08-17,54
+family,HOME AND KITCHEN II,2017-08-18,68
+family,HOME AND KITCHEN II,2017-08-19,74
+family,HOME AND KITCHEN II,2017-08-20,72
+family,HOME AND KITCHEN II,2017-08-21,73
+family,HOME AND KITCHEN II,2017-08-22,67
+family,HOME AND KITCHEN II,2017-08-23,70
+family,HOME AND KITCHEN II,2017-08-24,66
+family,HOME AND KITCHEN II,2017-08-25,70
+family,HOME AND KITCHEN II,2017-08-26,77
+family,HOME AND KITCHEN II,2017-08-27,73
+family,HOME AND KITCHEN II,2017-08-28,70
+family,HOME AND KITCHEN II,2017-08-29,72
+family,HOME AND KITCHEN II,2017-08-30,98
+family,HOME AND KITCHEN II,2017-08-31,91
+family,HOME APPLIANCES,2017-08-16,0
+family,HOME APPLIANCES,2017-08-17,0
+family,HOME APPLIANCES,2017-08-18,0
+family,HOME APPLIANCES,2017-08-19,0
+family,HOME APPLIANCES,2017-08-20,0
+family,HOME APPLIANCES,2017-08-21,0
+family,HOME APPLIANCES,2017-08-22,0
+family,HOME APPLIANCES,2017-08-23,0
+family,HOME APPLIANCES,2017-08-24,0
+family,HOME APPLIANCES,2017-08-25,0
+family,HOME APPLIANCES,2017-08-26,0
+family,HOME APPLIANCES,2017-08-27,0
+family,HOME APPLIANCES,2017-08-28,0
+family,HOME APPLIANCES,2017-08-29,0
+family,HOME APPLIANCES,2017-08-30,0
+family,HOME APPLIANCES,2017-08-31,0
+family,HOME CARE,2017-08-16,709
+family,HOME CARE,2017-08-17,357
+family,HOME CARE,2017-08-18,380
+family,HOME CARE,2017-08-19,424
+family,HOME CARE,2017-08-20,436
+family,HOME CARE,2017-08-21,384
+family,HOME CARE,2017-08-22,379
+family,HOME CARE,2017-08-23,366
+family,HOME CARE,2017-08-24,376
+family,HOME CARE,2017-08-25,381
+family,HOME CARE,2017-08-26,414
+family,HOME CARE,2017-08-27,433
+family,HOME CARE,2017-08-28,278
+family,HOME CARE,2017-08-29,288
+family,HOME CARE,2017-08-30,419
+family,HOME CARE,2017-08-31,267
+family,LADIESWEAR,2017-08-16,41
+family,LADIESWEAR,2017-08-17,36
+family,LADIESWEAR,2017-08-18,38
+family,LADIESWEAR,2017-08-19,71
+family,LADIESWEAR,2017-08-20,72
+family,LADIESWEAR,2017-08-21,33
+family,LADIESWEAR,2017-08-22,28
+family,LADIESWEAR,2017-08-23,32
+family,LADIESWEAR,2017-08-24,35
+family,LADIESWEAR,2017-08-25,37
+family,LADIESWEAR,2017-08-26,57
+family,LADIESWEAR,2017-08-27,72
+family,LADIESWEAR,2017-08-28,29
+family,LADIESWEAR,2017-08-29,45
+family,LADIESWEAR,2017-08-30,38
+family,LADIESWEAR,2017-08-31,34
+family,LAWN AND GARDEN,2017-08-16,842
+family,LAWN AND GARDEN,2017-08-17,1
+family,LAWN AND GARDEN,2017-08-18,0
+family,LAWN AND GARDEN,2017-08-19,0
+family,LAWN AND GARDEN,2017-08-20,0
+family,LAWN AND GARDEN,2017-08-21,0
+family,LAWN AND GARDEN,2017-08-22,31
+family,LAWN AND GARDEN,2017-08-23,163
+family,LAWN AND GARDEN,2017-08-24,1
+family,LAWN AND GARDEN,2017-08-25,0
+family,LAWN AND GARDEN,2017-08-26,0
+family,LAWN AND GARDEN,2017-08-27,0
+family,LAWN AND GARDEN,2017-08-28,2
+family,LAWN AND GARDEN,2017-08-29,26
+family,LAWN AND GARDEN,2017-08-30,184
+family,LAWN AND GARDEN,2017-08-31,1
+family,LINGERIE,2017-08-16,255
+family,LINGERIE,2017-08-17,39
+family,LINGERIE,2017-08-18,42
+family,LINGERIE,2017-08-19,53
+family,LINGERIE,2017-08-20,57
+family,LINGERIE,2017-08-21,41
+family,LINGERIE,2017-08-22,44
+family,LINGERIE,2017-08-23,55
+family,LINGERIE,2017-08-24,49
+family,LINGERIE,2017-08-25,45
+family,LINGERIE,2017-08-26,53
+family,LINGERIE,2017-08-27,59
+family,LINGERIE,2017-08-28,48
+family,LINGERIE,2017-08-29,48
+family,LINGERIE,2017-08-30,52
+family,LINGERIE,2017-08-31,62
+family,"LIQUOR,WINE,BEER",2017-08-16,509
+family,"LIQUOR,WINE,BEER",2017-08-17,169
+family,"LIQUOR,WINE,BEER",2017-08-18,246
+family,"LIQUOR,WINE,BEER",2017-08-19,269
+family,"LIQUOR,WINE,BEER",2017-08-20,210
+family,"LIQUOR,WINE,BEER",2017-08-21,143
+family,"LIQUOR,WINE,BEER",2017-08-22,160
+family,"LIQUOR,WINE,BEER",2017-08-23,182
+family,"LIQUOR,WINE,BEER",2017-08-24,112
+family,"LIQUOR,WINE,BEER",2017-08-25,149
+family,"LIQUOR,WINE,BEER",2017-08-26,160
+family,"LIQUOR,WINE,BEER",2017-08-27,132
+family,"LIQUOR,WINE,BEER",2017-08-28,61
+family,"LIQUOR,WINE,BEER",2017-08-29,59
+family,"LIQUOR,WINE,BEER",2017-08-30,101
+family,"LIQUOR,WINE,BEER",2017-08-31,89
+family,MAGAZINES,2017-08-16,0
+family,MAGAZINES,2017-08-17,0
+family,MAGAZINES,2017-08-18,0
+family,MAGAZINES,2017-08-19,0
+family,MAGAZINES,2017-08-20,0
+family,MAGAZINES,2017-08-21,0
+family,MAGAZINES,2017-08-22,0
+family,MAGAZINES,2017-08-23,0
+family,MAGAZINES,2017-08-24,0
+family,MAGAZINES,2017-08-25,0
+family,MAGAZINES,2017-08-26,0
+family,MAGAZINES,2017-08-27,0
+family,MAGAZINES,2017-08-28,0
+family,MAGAZINES,2017-08-29,0
+family,MAGAZINES,2017-08-30,4
+family,MAGAZINES,2017-08-31,2
+family,MEATS,2017-08-16,1
+family,MEATS,2017-08-17,485
+family,MEATS,2017-08-18,1231
+family,MEATS,2017-08-19,2
+family,MEATS,2017-08-20,0
+family,MEATS,2017-08-21,3
+family,MEATS,2017-08-22,0
+family,MEATS,2017-08-23,0
+family,MEATS,2017-08-24,497
+family,MEATS,2017-08-25,1247
+family,MEATS,2017-08-26,1
+family,MEATS,2017-08-27,2
+family,MEATS,2017-08-28,0
+family,MEATS,2017-08-29,1
+family,MEATS,2017-08-30,53
+family,MEATS,2017-08-31,507
+family,PERSONAL CARE,2017-08-16,972
+family,PERSONAL CARE,2017-08-17,472
+family,PERSONAL CARE,2017-08-18,535
+family,PERSONAL CARE,2017-08-19,579
+family,PERSONAL CARE,2017-08-20,605
+family,PERSONAL CARE,2017-08-21,557
+family,PERSONAL CARE,2017-08-22,550
+family,PERSONAL CARE,2017-08-23,649
+family,PERSONAL CARE,2017-08-24,521
+family,PERSONAL CARE,2017-08-25,529
+family,PERSONAL CARE,2017-08-26,622
+family,PERSONAL CARE,2017-08-27,683
+family,PERSONAL CARE,2017-08-28,599
+family,PERSONAL CARE,2017-08-29,571
+family,PERSONAL CARE,2017-08-30,708
+family,PERSONAL CARE,2017-08-31,627
+family,PET SUPPLIES,2017-08-16,0
+family,PET SUPPLIES,2017-08-17,1
+family,PET SUPPLIES,2017-08-18,0
+family,PET SUPPLIES,2017-08-19,0
+family,PET SUPPLIES,2017-08-20,0
+family,PET SUPPLIES,2017-08-21,0
+family,PET SUPPLIES,2017-08-22,0
+family,PET SUPPLIES,2017-08-23,1
+family,PET SUPPLIES,2017-08-24,0
+family,PET SUPPLIES,2017-08-25,0
+family,PET SUPPLIES,2017-08-26,0
+family,PET SUPPLIES,2017-08-27,0
+family,PET SUPPLIES,2017-08-28,0
+family,PET SUPPLIES,2017-08-29,0
+family,PET SUPPLIES,2017-08-30,3
+family,PET SUPPLIES,2017-08-31,2
+family,PLAYERS AND ELECTRONICS,2017-08-16,8
+family,PLAYERS AND ELECTRONICS,2017-08-17,4
+family,PLAYERS AND ELECTRONICS,2017-08-18,8
+family,PLAYERS AND ELECTRONICS,2017-08-19,11
+family,PLAYERS AND ELECTRONICS,2017-08-20,7
+family,PLAYERS AND ELECTRONICS,2017-08-21,6
+family,PLAYERS AND ELECTRONICS,2017-08-22,9
+family,PLAYERS AND ELECTRONICS,2017-08-23,4
+family,PLAYERS AND ELECTRONICS,2017-08-24,5
+family,PLAYERS AND ELECTRONICS,2017-08-25,7
+family,PLAYERS AND ELECTRONICS,2017-08-26,9
+family,PLAYERS AND ELECTRONICS,2017-08-27,7
+family,PLAYERS AND ELECTRONICS,2017-08-28,8
+family,PLAYERS AND ELECTRONICS,2017-08-29,7
+family,PLAYERS AND ELECTRONICS,2017-08-30,16
+family,PLAYERS AND ELECTRONICS,2017-08-31,1
+family,POULTRY,2017-08-16,10
+family,POULTRY,2017-08-17,5
+family,POULTRY,2017-08-18,1363
+family,POULTRY,2017-08-19,5
+family,POULTRY,2017-08-20,7
+family,POULTRY,2017-08-21,7
+family,POULTRY,2017-08-22,7
+family,POULTRY,2017-08-23,7
+family,POULTRY,2017-08-24,7
+family,POULTRY,2017-08-25,1348
+family,POULTRY,2017-08-26,11
+family,POULTRY,2017-08-27,12
+family,POULTRY,2017-08-28,12
+family,POULTRY,2017-08-29,10
+family,POULTRY,2017-08-30,37
+family,POULTRY,2017-08-31,21
+family,PREPARED FOODS,2017-08-16,8
+family,PREPARED FOODS,2017-08-17,1
+family,PREPARED FOODS,2017-08-18,20
+family,PREPARED FOODS,2017-08-19,0
+family,PREPARED FOODS,2017-08-20,0
+family,PREPARED FOODS,2017-08-21,0
+family,PREPARED FOODS,2017-08-22,1
+family,PREPARED FOODS,2017-08-23,1
+family,PREPARED FOODS,2017-08-24,1
+family,PREPARED FOODS,2017-08-25,20
+family,PREPARED FOODS,2017-08-26,0
+family,PREPARED FOODS,2017-08-27,0
+family,PREPARED FOODS,2017-08-28,0
+family,PREPARED FOODS,2017-08-29,0
+family,PREPARED FOODS,2017-08-30,18
+family,PREPARED FOODS,2017-08-31,6
+family,PRODUCE,2017-08-16,12059
+family,PRODUCE,2017-08-17,112
+family,PRODUCE,2017-08-18,141
+family,PRODUCE,2017-08-19,153
+family,PRODUCE,2017-08-20,152
+family,PRODUCE,2017-08-21,96
+family,PRODUCE,2017-08-22,2893
+family,PRODUCE,2017-08-23,5495
+family,PRODUCE,2017-08-24,85
+family,PRODUCE,2017-08-25,69
+family,PRODUCE,2017-08-26,81
+family,PRODUCE,2017-08-27,78
+family,PRODUCE,2017-08-28,80
+family,PRODUCE,2017-08-29,2864
+family,PRODUCE,2017-08-30,5817
+family,PRODUCE,2017-08-31,181
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-16,734
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-17,142
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-18,130
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-19,148
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-20,152
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-21,145
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-22,141
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-23,157
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-24,128
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-25,139
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-26,152
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-27,156
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-28,155
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-29,153
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-30,150
+family,SCHOOL AND OFFICE SUPPLIES,2017-08-31,155
+family,SEAFOOD,2017-08-16,0
+family,SEAFOOD,2017-08-17,0
+family,SEAFOOD,2017-08-18,140
+family,SEAFOOD,2017-08-19,42
+family,SEAFOOD,2017-08-20,0
+family,SEAFOOD,2017-08-21,0
+family,SEAFOOD,2017-08-22,0
+family,SEAFOOD,2017-08-23,6
+family,SEAFOOD,2017-08-24,17
+family,SEAFOOD,2017-08-25,130
+family,SEAFOOD,2017-08-26,64
+family,SEAFOOD,2017-08-27,18
+family,SEAFOOD,2017-08-28,17
+family,SEAFOOD,2017-08-29,18
+family,SEAFOOD,2017-08-30,26
+family,SEAFOOD,2017-08-31,19
+store,Магазин 1,2017-08-16,524
+store,Магазин 1,2017-08-17,113
+store,Магазин 1,2017-08-18,278
+store,Магазин 1,2017-08-19,121
+store,Магазин 1,2017-08-20,88
+store,Магазин 1,2017-08-21,118
+store,Магазин 1,2017-08-22,103
+store,Магазин 1,2017-08-23,364
+store,Магазин 1,2017-08-24,130
+store,Магазин 1,2017-08-25,294
+store,Магазин 1,2017-08-26,132
+store,Магазин 1,2017-08-27,88
+store,Магазин 1,2017-08-28,130
+store,Магазин 1,2017-08-29,133
+store,Магазин 1,2017-08-30,371
+store,Магазин 1,2017-08-31,155
+store,Магазин 2,2017-08-16,526
+store,Магазин 2,2017-08-17,120
+store,Магазин 2,2017-08-18,320
+store,Магазин 2,2017-08-19,136
+store,Магазин 2,2017-08-20,135
+store,Магазин 2,2017-08-21,135
+store,Магазин 2,2017-08-22,123
+store,Магазин 2,2017-08-23,357
+store,Магазин 2,2017-08-24,156
+store,Магазин 2,2017-08-25,338
+store,Магазин 2,2017-08-26,187
+store,Магазин 2,2017-08-27,175
+store,Магазин 2,2017-08-28,153
+store,Магазин 2,2017-08-29,157
+store,Магазин 2,2017-08-30,398
+store,Магазин 2,2017-08-31,183
+store,Магазин 3,2017-08-16,510
+store,Магазин 3,2017-08-17,142
+store,Магазин 3,2017-08-18,346
+store,Магазин 3,2017-08-19,149
+store,Магазин 3,2017-08-20,153
+store,Магазин 3,2017-08-21,137
+store,Магазин 3,2017-08-22,132
+store,Магазин 3,2017-08-23,416
+store,Магазин 3,2017-08-24,182
+store,Магазин 3,2017-08-25,382
+store,Магазин 3,2017-08-26,195
+store,Магазин 3,2017-08-27,203
+store,Магазин 3,2017-08-28,183
+store,Магазин 3,2017-08-29,187
+store,Магазин 3,2017-08-30,460
+store,Магазин 3,2017-08-31,218
+store,Магазин 4,2017-08-16,521
+store,Магазин 4,2017-08-17,113
+store,Магазин 4,2017-08-18,292
+store,Магазин 4,2017-08-19,130
+store,Магазин 4,2017-08-20,123
+store,Магазин 4,2017-08-21,120
+store,Магазин 4,2017-08-22,113
+store,Магазин 4,2017-08-23,322
+store,Магазин 4,2017-08-24,133
+store,Магазин 4,2017-08-25,326
+store,Магазин 4,2017-08-26,163
+store,Магазин 4,2017-08-27,178
+store,Магазин 4,2017-08-28,144
+store,Магазин 4,2017-08-29,155
+store,Магазин 4,2017-08-30,372
+store,Магазин 4,2017-08-31,186
+store,Магазин 5,2017-08-16,516
+store,Магазин 5,2017-08-17,113
+store,Магазин 5,2017-08-18,274
+store,Магазин 5,2017-08-19,129
+store,Магазин 5,2017-08-20,128
+store,Магазин 5,2017-08-21,121
+store,Магазин 5,2017-08-22,102
+store,Магазин 5,2017-08-23,306
+store,Магазин 5,2017-08-24,140
+store,Магазин 5,2017-08-25,269
+store,Магазин 5,2017-08-26,150
+store,Магазин 5,2017-08-27,158
+store,Магазин 5,2017-08-28,155
+store,Магазин 5,2017-08-29,154
+store,Магазин 5,2017-08-30,370
+store,Магазин 5,2017-08-31,168
+store,Магазин 6,2017-08-16,509
+store,Магазин 6,2017-08-17,134
+store,Магазин 6,2017-08-18,325
+store,Магазин 6,2017-08-19,144
+store,Магазин 6,2017-08-20,147
+store,Магазин 6,2017-08-21,136
+store,Магазин 6,2017-08-22,130
+store,Магазин 6,2017-08-23,363
+store,Магазин 6,2017-08-24,151
+store,Магазин 6,2017-08-25,330
+store,Магазин 6,2017-08-26,190
+store,Магазин 6,2017-08-27,204
+store,Магазин 6,2017-08-28,176
+store,Магазин 6,2017-08-29,170
+store,Магазин 6,2017-08-30,396
+store,Магазин 6,2017-08-31,199
+store,Магазин 7,2017-08-16,526
+store,Магазин 7,2017-08-17,1
+store,Магазин 7,2017-08-18,302
+store,Магазин 7,2017-08-19,131
+store,Магазин 7,2017-08-20,126
+store,Магазин 7,2017-08-21,130
+store,Магазин 7,2017-08-22,126
+store,Магазин 7,2017-08-23,387
+store,Магазин 7,2017-08-24,142
+store,Магазин 7,2017-08-25,332
+store,Магазин 7,2017-08-26,154
+store,Магазин 7,2017-08-27,181
+store,Магазин 7,2017-08-28,157
+store,Магазин 7,2017-08-29,170
+store,Магазин 7,2017-08-30,435
+store,Магазин 7,2017-08-31,175
+store,Магазин 8,2017-08-16,512
+store,Магазин 8,2017-08-17,1
+store,Магазин 8,2017-08-18,323
+store,Магазин 8,2017-08-19,152
+store,Магазин 8,2017-08-20,146
+store,Магазин 8,2017-08-21,137
+store,Магазин 8,2017-08-22,139
+store,Магазин 8,2017-08-23,408
+store,Магазин 8,2017-08-24,133
+store,Магазин 8,2017-08-25,358
+store,Магазин 8,2017-08-26,183
+store,Магазин 8,2017-08-27,189
+store,Магазин 8,2017-08-28,171
+store,Магазин 8,2017-08-29,0
+store,Магазин 8,2017-08-30,448
+store,Магазин 8,2017-08-31,187
+store,Магазин 9,2017-08-16,599
+store,Магазин 9,2017-08-17,212
+store,Магазин 9,2017-08-18,259
+store,Магазин 9,2017-08-19,219
+store,Магазин 9,2017-08-20,279
+store,Магазин 9,2017-08-21,219
+store,Магазин 9,2017-08-22,349
+store,Магазин 9,2017-08-23,315
+store,Магазин 9,2017-08-24,196
+store,Магазин 9,2017-08-25,236
+store,Магазин 9,2017-08-26,202
+store,Магазин 9,2017-08-27,260
+store,Магазин 9,2017-08-28,185
+store,Магазин 9,2017-08-29,310
+store,Магазин 9,2017-08-30,333
+store,Магазин 9,2017-08-31,223
+store,Магазин 10,2017-08-16,629
+store,Магазин 10,2017-08-17,130
+store,Магазин 10,2017-08-18,161
+store,Магазин 10,2017-08-19,141
+store,Магазин 10,2017-08-20,160
+store,Магазин 10,2017-08-21,132
+store,Магазин 10,2017-08-22,176
+store,Магазин 10,2017-08-23,181
+store,Магазин 10,2017-08-24,132
+store,Магазин 10,2017-08-25,154
+store,Магазин 10,2017-08-26,138
+store,Магазин 10,2017-08-27,152
+store,Магазин 10,2017-08-28,120
+store,Магазин 10,2017-08-29,171
+store,Магазин 10,2017-08-30,1238
+store,Магазин 10,2017-08-31,161
+store,Магазин 11,2017-08-16,619
+store,Магазин 11,2017-08-17,205
+store,Магазин 11,2017-08-18,268
+store,Магазин 11,2017-08-19,208
+store,Магазин 11,2017-08-20,260
+store,Магазин 11,2017-08-21,199
+store,Магазин 11,2017-08-22,329
+store,Магазин 11,2017-08-23,306
+store,Магазин 11,2017-08-24,192
+store,Магазин 11,2017-08-25,244
+store,Магазин 11,2017-08-26,193
+store,Магазин 11,2017-08-27,252
+store,Магазин 11,2017-08-28,195
+store,Магазин 11,2017-08-29,319
+store,Магазин 11,2017-08-30,315
+store,Магазин 11,2017-08-31,225
+store,Магазин 12,2017-08-16,610
+store,Магазин 12,2017-08-17,156
+store,Магазин 12,2017-08-18,177
+store,Магазин 12,2017-08-19,157
+store,Магазин 12,2017-08-20,175
+store,Магазин 12,2017-08-21,151
+store,Магазин 12,2017-08-22,225
+store,Магазин 12,2017-08-23,214
+store,Магазин 12,2017-08-24,146
+store,Магазин 12,2017-08-25,171
+store,Магазин 12,2017-08-26,136
+store,Магазин 12,2017-08-27,168
+store,Магазин 12,2017-08-28,130
+store,Магазин 12,2017-08-29,204
+store,Магазин 12,2017-08-30,243
+store,Магазин 12,2017-08-31,157
+store,Магазин 13,2017-08-16,626
+store,Магазин 13,2017-08-17,122
+store,Магазин 13,2017-08-18,157
+store,Магазин 13,2017-08-19,142
+store,Магазин 13,2017-08-20,149
+store,Магазин 13,2017-08-21,140
+store,Магазин 13,2017-08-22,172
+store,Магазин 13,2017-08-23,211
+store,Магазин 13,2017-08-24,118
+store,Магазин 13,2017-08-25,160
+store,Магазин 13,2017-08-26,140
+store,Магазин 13,2017-08-27,152
+store,Магазин 13,2017-08-28,131
+store,Магазин 13,2017-08-29,156
+store,Магазин 13,2017-08-30,203
+store,Магазин 13,2017-08-31,149
+store,Магазин 14,2017-08-16,613
+store,Магазин 14,2017-08-17,146
+store,Магазин 14,2017-08-18,185
+store,Магазин 14,2017-08-19,155
+store,Магазин 14,2017-08-20,159
+store,Магазин 14,2017-08-21,143
+store,Магазин 14,2017-08-22,212
+store,Магазин 14,2017-08-23,207
+store,Магазин 14,2017-08-24,134
+store,Магазин 14,2017-08-25,174
+store,Магазин 14,2017-08-26,153
+store,Магазин 14,2017-08-27,139
+store,Магазин 14,2017-08-28,131
+store,Магазин 14,2017-08-29,194
+store,Магазин 14,2017-08-30,210
+store,Магазин 14,2017-08-31,152
+store,Магазин 15,2017-08-16,627
+store,Магазин 15,2017-08-17,182
+store,Магазин 15,2017-08-18,225
+store,Магазин 15,2017-08-19,164
+store,Магазин 15,2017-08-20,183
+store,Магазин 15,2017-08-21,181
+store,Магазин 15,2017-08-22,247
+store,Магазин 15,2017-08-23,266
+store,Магазин 15,2017-08-24,150
+store,Магазин 15,2017-08-25,180
+store,Магазин 15,2017-08-26,158
+store,Магазин 15,2017-08-27,168
+store,Магазин 15,2017-08-28,158
+store,Магазин 15,2017-08-29,242
+store,Магазин 15,2017-08-30,249
+store,Магазин 15,2017-08-31,174
+store,Магазин 16,2017-08-16,605
+store,Магазин 16,2017-08-17,126
+store,Магазин 16,2017-08-18,152
+store,Магазин 16,2017-08-19,138
+store,Магазин 16,2017-08-20,169
+store,Магазин 16,2017-08-21,152
+store,Магазин 16,2017-08-22,200
+store,Магазин 16,2017-08-23,194
+store,Магазин 16,2017-08-24,126
+store,Магазин 16,2017-08-25,134
+store,Магазин 16,2017-08-26,123
+store,Магазин 16,2017-08-27,167
+store,Магазин 16,2017-08-28,113
+store,Магазин 16,2017-08-29,191
+store,Магазин 16,2017-08-30,1326
+store,Магазин 16,2017-08-31,143
+store,Магазин 17,2017-08-16,592
+store,Магазин 17,2017-08-17,155
+store,Магазин 17,2017-08-18,211
+store,Магазин 17,2017-08-19,181
+store,Магазин 17,2017-08-20,219
+store,Магазин 17,2017-08-21,179
+store,Магазин 17,2017-08-22,266
+store,Магазин 17,2017-08-23,258
+store,Магазин 17,2017-08-24,157
+store,Магазин 17,2017-08-25,201
+store,Магазин 17,2017-08-26,168
+store,Магазин 17,2017-08-27,215
+store,Магазин 17,2017-08-28,144
+store,Магазин 17,2017-08-29,268
+store,Магазин 17,2017-08-30,275
+store,Магазин 17,2017-08-31,191
+store,Магазин 18,2017-08-16,618
+store,Магазин 18,2017-08-17,199
+store,Магазин 18,2017-08-18,245
+store,Магазин 18,2017-08-19,221
+store,Магазин 18,2017-08-20,276
+store,Магазин 18,2017-08-21,199
+store,Магазин 18,2017-08-22,326
+store,Магазин 18,2017-08-23,290
+store,Магазин 18,2017-08-24,178
+store,Магазин 18,2017-08-25,204
+store,Магазин 18,2017-08-26,198
+store,Магазин 18,2017-08-27,263
+store,Магазин 18,2017-08-28,171
+store,Магазин 18,2017-08-29,312
+store,Магазин 18,2017-08-30,287
+store,Магазин 18,2017-08-31,189
+store,Магазин 19,2017-08-16,610
+store,Магазин 19,2017-08-17,129
+store,Магазин 19,2017-08-18,179
+store,Магазин 19,2017-08-19,171
+store,Магазин 19,2017-08-20,152
+store,Магазин 19,2017-08-21,160
+store,Магазин 19,2017-08-22,202
+store,Магазин 19,2017-08-23,213
+store,Магазин 19,2017-08-24,127
+store,Магазин 19,2017-08-25,169
+store,Магазин 19,2017-08-26,139
+store,Магазин 19,2017-08-27,161
+store,Магазин 19,2017-08-28,131
+store,Магазин 19,2017-08-29,204
+store,Магазин 19,2017-08-30,232
+store,Магазин 19,2017-08-31,158
+store,Магазин 20,2017-08-16,607
+store,Магазин 20,2017-08-17,206
+store,Магазин 20,2017-08-18,250
+store,Магазин 20,2017-08-19,220
+store,Магазин 20,2017-08-20,280
+store,Магазин 20,2017-08-21,201
+store,Магазин 20,2017-08-22,288
+store,Магазин 20,2017-08-23,307
+store,Магазин 20,2017-08-24,183
+store,Магазин 20,2017-08-25,236
+store,Магазин 20,2017-08-26,192
+store,Магазин 20,2017-08-27,260
+store,Магазин 20,2017-08-28,185
+store,Магазин 20,2017-08-29,284
+store,Магазин 20,2017-08-30,306
+store,Магазин 20,2017-08-31,216
+store,Магазин 21,2017-08-16,618
+store,Магазин 21,2017-08-17,209
+store,Магазин 21,2017-08-18,242
+store,Магазин 21,2017-08-19,203
+store,Магазин 21,2017-08-20,269
+store,Магазин 21,2017-08-21,182
+store,Магазин 21,2017-08-22,296
+store,Магазин 21,2017-08-23,280
+store,Магазин 21,2017-08-24,164
+store,Магазин 21,2017-08-25,223
+store,Магазин 21,2017-08-26,186
+store,Магазин 21,2017-08-27,233
+store,Магазин 21,2017-08-28,173
+store,Магазин 21,2017-08-29,280
+store,Магазин 21,2017-08-30,284
+store,Магазин 21,2017-08-31,186
+store,Магазин 22,2017-08-16,601
+store,Магазин 22,2017-08-17,145
+store,Магазин 22,2017-08-18,188
+store,Магазин 22,2017-08-19,168
+store,Магазин 22,2017-08-20,172
+store,Магазин 22,2017-08-21,156
+store,Магазин 22,2017-08-22,240
+store,Магазин 22,2017-08-23,213
+store,Магазин 22,2017-08-24,144
+store,Магазин 22,2017-08-25,164
+store,Магазин 22,2017-08-26,143
+store,Магазин 22,2017-08-27,165
+store,Магазин 22,2017-08-28,140
+store,Магазин 22,2017-08-29,222
+store,Магазин 22,2017-08-30,238
+store,Магазин 22,2017-08-31,155
+store,Магазин 23,2017-08-16,530
+store,Магазин 23,2017-08-17,100
+store,Магазин 23,2017-08-18,243
+store,Магазин 23,2017-08-19,107
+store,Магазин 23,2017-08-20,109
+store,Магазин 23,2017-08-21,97
+store,Магазин 23,2017-08-22,93
+store,Магазин 23,2017-08-23,295
+store,Магазин 23,2017-08-24,119
+store,Магазин 23,2017-08-25,283
+store,Магазин 23,2017-08-26,150
+store,Магазин 23,2017-08-27,154
+store,Магазин 23,2017-08-28,141
+store,Магазин 23,2017-08-29,131
+store,Магазин 23,2017-08-30,334
+store,Магазин 23,2017-08-31,156
+store,Магазин 24,2017-08-16,518
+store,Магазин 24,2017-08-17,1
+store,Магазин 24,2017-08-18,320
+store,Магазин 24,2017-08-19,133
+store,Магазин 24,2017-08-20,133
+store,Магазин 24,2017-08-21,128
+store,Магазин 24,2017-08-22,129
+store,Магазин 24,2017-08-23,354
+store,Магазин 24,2017-08-24,145
+store,Магазин 24,2017-08-25,326
+store,Магазин 24,2017-08-26,160
+store,Магазин 24,2017-08-27,150
+store,Магазин 24,2017-08-28,144
+store,Магазин 24,2017-08-29,145
+store,Магазин 24,2017-08-30,393
+store,Магазин 24,2017-08-31,170
+store,Магазин 25,2017-08-16,520
+store,Магазин 25,2017-08-17,94
+store,Магазин 25,2017-08-18,264
+store,Магазин 25,2017-08-19,107
+store,Магазин 25,2017-08-20,113
+store,Магазин 25,2017-08-21,102
+store,Магазин 25,2017-08-22,102
+store,Магазин 25,2017-08-23,273
+store,Магазин 25,2017-08-24,102
+store,Магазин 25,2017-08-25,272
+store,Магазин 25,2017-08-26,137
+store,Магазин 25,2017-08-27,122
+store,Магазин 25,2017-08-28,127
+store,Магазин 25,2017-08-29,122
+store,Магазин 25,2017-08-30,324
+store,Магазин 25,2017-08-31,142
+store,Магазин 26,2017-08-16,522
+store,Магазин 26,2017-08-17,76
+store,Магазин 26,2017-08-18,186
+store,Магазин 26,2017-08-19,99
+store,Магазин 26,2017-08-20,99
+store,Магазин 26,2017-08-21,74
+store,Магазин 26,2017-08-22,77
+store,Магазин 26,2017-08-23,206
+store,Магазин 26,2017-08-24,80
+store,Магазин 26,2017-08-25,210
+store,Магазин 26,2017-08-26,119
+store,Магазин 26,2017-08-27,126
+store,Магазин 26,2017-08-28,93
+store,Магазин 26,2017-08-29,92
+store,Магазин 26,2017-08-30,246
+store,Магазин 26,2017-08-31,117
+store,Магазин 27,2017-08-16,523
+store,Магазин 27,2017-08-17,115
+store,Магазин 27,2017-08-18,298
+store,Магазин 27,2017-08-19,137
+store,Магазин 27,2017-08-20,143
+store,Магазин 27,2017-08-21,125
+store,Магазин 27,2017-08-22,110
+store,Магазин 27,2017-08-23,365
+store,Магазин 27,2017-08-24,144
+store,Магазин 27,2017-08-25,331
+store,Магазин 27,2017-08-26,168
+store,Магазин 27,2017-08-27,183
+store,Магазин 27,2017-08-28,154
+store,Магазин 27,2017-08-29,155
+store,Магазин 27,2017-08-30,406
+store,Магазин 27,2017-08-31,164
+store,Магазин 28,2017-08-16,628
+store,Магазин 28,2017-08-17,205
+store,Магазин 28,2017-08-18,245
+store,Магазин 28,2017-08-19,209
+store,Магазин 28,2017-08-20,267
+store,Магазин 28,2017-08-21,196
+store,Магазин 28,2017-08-22,286
+store,Магазин 28,2017-08-23,302
+store,Магазин 28,2017-08-24,173
+store,Магазин 28,2017-08-25,220
+store,Магазин 28,2017-08-26,182
+store,Магазин 28,2017-08-27,251
+store,Магазин 28,2017-08-28,167
+store,Магазин 28,2017-08-29,285
+store,Магазин 28,2017-08-30,310
+store,Магазин 28,2017-08-31,200
+store,Магазин 29,2017-08-16,632
+store,Магазин 29,2017-08-17,207
+store,Магазин 29,2017-08-18,248
+store,Магазин 29,2017-08-19,207
+store,Магазин 29,2017-08-20,267
+store,Магазин 29,2017-08-21,190
+store,Магазин 29,2017-08-22,318
+store,Магазин 29,2017-08-23,290
+store,Магазин 29,2017-08-24,179
+store,Магазин 29,2017-08-25,220
+store,Магазин 29,2017-08-26,182
+store,Магазин 29,2017-08-27,255
+store,Магазин 29,2017-08-28,169
+store,Магазин 29,2017-08-29,303
+store,Магазин 29,2017-08-30,306
+store,Магазин 29,2017-08-31,194
+store,Магазин 30,2017-08-16,601
+store,Магазин 30,2017-08-17,142
+store,Магазин 30,2017-08-18,164
+store,Магазин 30,2017-08-19,136
+store,Магазин 30,2017-08-20,152
+store,Магазин 30,2017-08-21,125
+store,Магазин 30,2017-08-22,224
+store,Магазин 30,2017-08-23,195
+store,Магазин 30,2017-08-24,124
+store,Магазин 30,2017-08-25,153
+store,Магазин 30,2017-08-26,110
+store,Магазин 30,2017-08-27,158
+store,Магазин 30,2017-08-28,112
+store,Магазин 30,2017-08-29,213
+store,Магазин 30,2017-08-30,200
+store,Магазин 30,2017-08-31,153
+store,Магазин 31,2017-08-16,610
+store,Магазин 31,2017-08-17,182
+store,Магазин 31,2017-08-18,220
+store,Магазин 31,2017-08-19,204
+store,Магазин 31,2017-08-20,246
+store,Магазин 31,2017-08-21,178
+store,Магазин 31,2017-08-22,294
+store,Магазин 31,2017-08-23,259
+store,Магазин 31,2017-08-24,176
+store,Магазин 31,2017-08-25,207
+store,Магазин 31,2017-08-26,166
+store,Магазин 31,2017-08-27,230
+store,Магазин 31,2017-08-28,161
+store,Магазин 31,2017-08-29,276
+store,Магазин 31,2017-08-30,307
+store,Магазин 31,2017-08-31,186
+store,Магазин 32,2017-08-16,605
+store,Магазин 32,2017-08-17,117
+store,Магазин 32,2017-08-18,132
+store,Магазин 32,2017-08-19,122
+store,Магазин 32,2017-08-20,142
+store,Магазин 32,2017-08-21,115
+store,Магазин 32,2017-08-22,175
+store,Магазин 32,2017-08-23,170
+store,Магазин 32,2017-08-24,118
+store,Магазин 32,2017-08-25,127
+store,Магазин 32,2017-08-26,119
+store,Магазин 32,2017-08-27,143
+store,Магазин 32,2017-08-28,107
+store,Магазин 32,2017-08-29,139
+store,Магазин 32,2017-08-30,165
+store,Магазин 32,2017-08-31,127
+store,Магазин 33,2017-08-16,605
+store,Магазин 33,2017-08-17,144
+store,Магазин 33,2017-08-18,187
+store,Магазин 33,2017-08-19,157
+store,Магазин 33,2017-08-20,181
+store,Магазин 33,2017-08-21,153
+store,Магазин 33,2017-08-22,234
+store,Магазин 33,2017-08-23,224
+store,Магазин 33,2017-08-24,140
+store,Магазин 33,2017-08-25,167
+store,Магазин 33,2017-08-26,136
+store,Магазин 33,2017-08-27,181
+store,Магазин 33,2017-08-28,141
+store,Магазин 33,2017-08-29,228
+store,Магазин 33,2017-08-30,251
+store,Магазин 33,2017-08-31,1639
+store,Магазин 34,2017-08-16,639
+store,Магазин 34,2017-08-17,176
+store,Магазин 34,2017-08-18,232
+store,Магазин 34,2017-08-19,179
+store,Магазин 34,2017-08-20,239
+store,Магазин 34,2017-08-21,174
+store,Магазин 34,2017-08-22,253
+store,Магазин 34,2017-08-23,252
+store,Магазин 34,2017-08-24,163
+store,Магазин 34,2017-08-25,200
+store,Магазин 34,2017-08-26,159
+store,Магазин 34,2017-08-27,208
+store,Магазин 34,2017-08-28,153
+store,Магазин 34,2017-08-29,252
+store,Магазин 34,2017-08-30,282
+store,Магазин 34,2017-08-31,181
+store,Магазин 35,2017-08-16,597
+store,Магазин 35,2017-08-17,153
+store,Магазин 35,2017-08-18,143
+store,Магазин 35,2017-08-19,141
+store,Магазин 35,2017-08-20,144
+store,Магазин 35,2017-08-21,135
+store,Магазин 35,2017-08-22,207
+store,Магазин 35,2017-08-23,188
+store,Магазин 35,2017-08-24,134
+store,Магазин 35,2017-08-25,129
+store,Магазин 35,2017-08-26,132
+store,Магазин 35,2017-08-27,150
+store,Магазин 35,2017-08-28,110
+store,Магазин 35,2017-08-29,189
+store,Магазин 35,2017-08-30,176
+store,Магазин 35,2017-08-31,158
+store,Магазин 36,2017-08-16,609
+store,Магазин 36,2017-08-17,184
+store,Магазин 36,2017-08-18,224
+store,Магазин 36,2017-08-19,201
+store,Магазин 36,2017-08-20,252
+store,Магазин 36,2017-08-21,182
+store,Магазин 36,2017-08-22,311
+store,Магазин 36,2017-08-23,294
+store,Магазин 36,2017-08-24,157
+store,Магазин 36,2017-08-25,200
+store,Магазин 36,2017-08-26,170
+store,Магазин 36,2017-08-27,223
+store,Магазин 36,2017-08-28,158
+store,Магазин 36,2017-08-29,281
+store,Магазин 36,2017-08-30,1749
+store,Магазин 36,2017-08-31,171
+store,Магазин 37,2017-08-16,532
+store,Магазин 37,2017-08-17,132
+store,Магазин 37,2017-08-18,259
+store,Магазин 37,2017-08-19,138
+store,Магазин 37,2017-08-20,121
+store,Магазин 37,2017-08-21,126
+store,Магазин 37,2017-08-22,122
+store,Магазин 37,2017-08-23,365
+store,Магазин 37,2017-08-24,153
+store,Магазин 37,2017-08-25,306
+store,Магазин 37,2017-08-26,148
+store,Магазин 37,2017-08-27,154
+store,Магазин 37,2017-08-28,151
+store,Магазин 37,2017-08-29,150
+store,Магазин 37,2017-08-30,401
+store,Магазин 37,2017-08-31,177
+store,Магазин 38,2017-08-16,515
+store,Магазин 38,2017-08-17,124
+store,Магазин 38,2017-08-18,262
+store,Магазин 38,2017-08-19,138
+store,Магазин 38,2017-08-20,132
+store,Магазин 38,2017-08-21,122
+store,Магазин 38,2017-08-22,120
+store,Магазин 38,2017-08-23,336
+store,Магазин 38,2017-08-24,158
+store,Магазин 38,2017-08-25,281
+store,Магазин 38,2017-08-26,182
+store,Магазин 38,2017-08-27,175
+store,Магазин 38,2017-08-28,174
+store,Магазин 38,2017-08-29,167
+store,Магазин 38,2017-08-30,383
+store,Магазин 38,2017-08-31,180
+store,Магазин 39,2017-08-16,612
+store,Магазин 39,2017-08-17,206
+store,Магазин 39,2017-08-18,247
+store,Магазин 39,2017-08-19,211
+store,Магазин 39,2017-08-20,282
+store,Магазин 39,2017-08-21,202
+store,Магазин 39,2017-08-22,344
+store,Магазин 39,2017-08-23,307
+store,Магазин 39,2017-08-24,178
+store,Магазин 39,2017-08-25,220
+store,Магазин 39,2017-08-26,192
+store,Магазин 39,2017-08-27,256
+store,Магазин 39,2017-08-28,182
+store,Магазин 39,2017-08-29,308
+store,Магазин 39,2017-08-30,301
+store,Магазин 39,2017-08-31,199
+store,Магазин 40,2017-08-16,617
+store,Магазин 40,2017-08-17,152
+store,Магазин 40,2017-08-18,222
+store,Магазин 40,2017-08-19,169
+store,Магазин 40,2017-08-20,198
+store,Магазин 40,2017-08-21,174
+store,Магазин 40,2017-08-22,274
+store,Магазин 40,2017-08-23,253
+store,Магазин 40,2017-08-24,148
+store,Магазин 40,2017-08-25,195
+store,Магазин 40,2017-08-26,152
+store,Магазин 40,2017-08-27,187
+store,Магазин 40,2017-08-28,145
+store,Магазин 40,2017-08-29,267
+store,Магазин 40,2017-08-30,276
+store,Магазин 40,2017-08-31,179
+store,Магазин 41,2017-08-16,515
+store,Магазин 41,2017-08-17,123
+store,Магазин 41,2017-08-18,257
+store,Магазин 41,2017-08-19,137
+store,Магазин 41,2017-08-20,133
+store,Магазин 41,2017-08-21,120
+store,Магазин 41,2017-08-22,113
+store,Магазин 41,2017-08-23,326
+store,Магазин 41,2017-08-24,143
+store,Магазин 41,2017-08-25,281
+store,Магазин 41,2017-08-26,162
+store,Магазин 41,2017-08-27,167
+store,Магазин 41,2017-08-28,151
+store,Магазин 41,2017-08-29,151
+store,Магазин 41,2017-08-30,360
+store,Магазин 41,2017-08-31,158
+store,Магазин 42,2017-08-16,520
+store,Магазин 42,2017-08-17,1
+store,Магазин 42,2017-08-18,246
+store,Магазин 42,2017-08-19,126
+store,Магазин 42,2017-08-20,132
+store,Магазин 42,2017-08-21,126
+store,Магазин 42,2017-08-22,101
+store,Магазин 42,2017-08-23,340
+store,Магазин 42,2017-08-24,145
+store,Магазин 42,2017-08-25,290
+store,Магазин 42,2017-08-26,165
+store,Магазин 42,2017-08-27,164
+store,Магазин 42,2017-08-28,151
+store,Магазин 42,2017-08-29,145
+store,Магазин 42,2017-08-30,401
+store,Магазин 42,2017-08-31,168
+store,Магазин 43,2017-08-16,585
+store,Магазин 43,2017-08-17,173
+store,Магазин 43,2017-08-18,229
+store,Магазин 43,2017-08-19,186
+store,Магазин 43,2017-08-20,246
+store,Магазин 43,2017-08-21,181
+store,Магазин 43,2017-08-22,279
+store,Магазин 43,2017-08-23,279
+store,Магазин 43,2017-08-24,173
+store,Магазин 43,2017-08-25,222
+store,Магазин 43,2017-08-26,167
+store,Магазин 43,2017-08-27,231
+store,Магазин 43,2017-08-28,165
+store,Магазин 43,2017-08-29,284
+store,Магазин 43,2017-08-30,266
+store,Магазин 43,2017-08-31,184
+store,Магазин 44,2017-08-16,519
+store,Магазин 44,2017-08-17,176
+store,Магазин 44,2017-08-18,384
+store,Магазин 44,2017-08-19,191
+store,Магазин 44,2017-08-20,185
+store,Магазин 44,2017-08-21,167
+store,Магазин 44,2017-08-22,163
+store,Магазин 44,2017-08-23,459
+store,Магазин 44,2017-08-24,231
+store,Магазин 44,2017-08-25,429
+store,Магазин 44,2017-08-26,242
+store,Магазин 44,2017-08-27,244
+store,Магазин 44,2017-08-28,225
+store,Магазин 44,2017-08-29,228
+store,Магазин 44,2017-08-30,505
+store,Магазин 44,2017-08-31,252
+store,Магазин 45,2017-08-16,527
+store,Магазин 45,2017-08-17,164
+store,Магазин 45,2017-08-18,376
+store,Магазин 45,2017-08-19,182
+store,Магазин 45,2017-08-20,183
+store,Магазин 45,2017-08-21,163
+store,Магазин 45,2017-08-22,159
+store,Магазин 45,2017-08-23,444
+store,Магазин 45,2017-08-24,213
+store,Магазин 45,2017-08-25,418
+store,Магазин 45,2017-08-26,239
+store,Магазин 45,2017-08-27,241
+store,Магазин 45,2017-08-28,227
+store,Магазин 45,2017-08-29,221
+store,Магазин 45,2017-08-30,499
+store,Магазин 45,2017-08-31,254
+store,Магазин 46,2017-08-16,512
+store,Магазин 46,2017-08-17,171
+store,Магазин 46,2017-08-18,356
+store,Магазин 46,2017-08-19,184
+store,Магазин 46,2017-08-20,186
+store,Магазин 46,2017-08-21,160
+store,Магазин 46,2017-08-22,163
+store,Магазин 46,2017-08-23,441
+store,Магазин 46,2017-08-24,195
+store,Магазин 46,2017-08-25,392
+store,Магазин 46,2017-08-26,235
+store,Магазин 46,2017-08-27,237
+store,Магазин 46,2017-08-28,196
+store,Магазин 46,2017-08-29,196
+store,Магазин 46,2017-08-30,472
+store,Магазин 46,2017-08-31,237
+store,Магазин 47,2017-08-16,521
+store,Магазин 47,2017-08-17,173
+store,Магазин 47,2017-08-18,379
+store,Магазин 47,2017-08-19,189
+store,Магазин 47,2017-08-20,183
+store,Магазин 47,2017-08-21,176
+store,Магазин 47,2017-08-22,166
+store,Магазин 47,2017-08-23,434
+store,Магазин 47,2017-08-24,201
+store,Магазин 47,2017-08-25,392
+store,Магазин 47,2017-08-26,215
+store,Магазин 47,2017-08-27,231
+store,Магазин 47,2017-08-28,206
+store,Магазин 47,2017-08-29,230
+store,Магазин 47,2017-08-30,477
+store,Магазин 47,2017-08-31,253
+store,Магазин 48,2017-08-16,522
+store,Магазин 48,2017-08-17,150
+store,Магазин 48,2017-08-18,350
+store,Магазин 48,2017-08-19,172
+store,Магазин 48,2017-08-20,168
+store,Магазин 48,2017-08-21,150
+store,Магазин 48,2017-08-22,141
+store,Магазин 48,2017-08-23,383
+store,Магазин 48,2017-08-24,204
+store,Магазин 48,2017-08-25,370
+store,Магазин 48,2017-08-26,209
+store,Магазин 48,2017-08-27,221
+store,Магазин 48,2017-08-28,206
+store,Магазин 48,2017-08-29,197
+store,Магазин 48,2017-08-30,443
+store,Магазин 48,2017-08-31,225
+store,Магазин 49,2017-08-16,515
+store,Магазин 49,2017-08-17,161
+store,Магазин 49,2017-08-18,364
+store,Магазин 49,2017-08-19,167
+store,Магазин 49,2017-08-20,174
+store,Магазин 49,2017-08-21,151
+store,Магазин 49,2017-08-22,148
+store,Магазин 49,2017-08-23,452
+store,Магазин 49,2017-08-24,193
+store,Магазин 49,2017-08-25,414
+store,Магазин 49,2017-08-26,217
+store,Магазин 49,2017-08-27,220
+store,Магазин 49,2017-08-28,210
+store,Магазин 49,2017-08-29,203
+store,Магазин 49,2017-08-30,486
+store,Магазин 49,2017-08-31,234
+store,Магазин 50,2017-08-16,516
+store,Магазин 50,2017-08-17,143
+store,Магазин 50,2017-08-18,329
+store,Магазин 50,2017-08-19,154
+store,Магазин 50,2017-08-20,154
+store,Магазин 50,2017-08-21,146
+store,Магазин 50,2017-08-22,143
+store,Магазин 50,2017-08-23,401
+store,Магазин 50,2017-08-24,168
+store,Магазин 50,2017-08-25,357
+store,Магазин 50,2017-08-26,192
+store,Магазин 50,2017-08-27,191
+store,Магазин 50,2017-08-28,175
+store,Магазин 50,2017-08-29,173
+store,Магазин 50,2017-08-30,441
+store,Магазин 50,2017-08-31,199
+store,Магазин 51,2017-08-16,521
+store,Магазин 51,2017-08-17,123
+store,Магазин 51,2017-08-18,307
+store,Магазин 51,2017-08-19,142
+store,Магазин 51,2017-08-20,143
+store,Магазин 51,2017-08-21,128
+store,Магазин 51,2017-08-22,120
+store,Магазин 51,2017-08-23,387
+store,Магазин 51,2017-08-24,125
+store,Магазин 51,2017-08-25,294
+store,Магазин 51,2017-08-26,169
+store,Магазин 51,2017-08-27,190
+store,Магазин 51,2017-08-28,163
+store,Магазин 51,2017-08-29,161
+store,Магазин 51,2017-08-30,416
+store,Магазин 51,2017-08-31,176
+store,Магазин 52,2017-08-16,501
+store,Магазин 52,2017-08-17,132
+store,Магазин 52,2017-08-18,325
+store,Магазин 52,2017-08-19,143
+store,Магазин 52,2017-08-20,144
+store,Магазин 52,2017-08-21,137
+store,Магазин 52,2017-08-22,130
+store,Магазин 52,2017-08-23,376
+store,Магазин 52,2017-08-24,147
+store,Магазин 52,2017-08-25,362
+store,Магазин 52,2017-08-26,188
+store,Магазин 52,2017-08-27,193
+store,Магазин 52,2017-08-28,180
+store,Магазин 52,2017-08-29,179
+store,Магазин 52,2017-08-30,423
+store,Магазин 52,2017-08-31,201
+store,Магазин 53,2017-08-16,519
+store,Магазин 53,2017-08-17,101
+store,Магазин 53,2017-08-18,250
+store,Магазин 53,2017-08-19,124
+store,Магазин 53,2017-08-20,125
+store,Магазин 53,2017-08-21,120
+store,Магазин 53,2017-08-22,104
+store,Магазин 53,2017-08-23,292
+store,Магазин 53,2017-08-24,108
+store,Магазин 53,2017-08-25,297
+store,Магазин 53,2017-08-26,136
+store,Магазин 53,2017-08-27,148
+store,Магазин 53,2017-08-28,133
+store,Магазин 53,2017-08-29,138
+store,Магазин 53,2017-08-30,326
+store,Магазин 53,2017-08-31,153
+store,Магазин 54,2017-08-16,613
+store,Магазин 54,2017-08-17,145
+store,Магазин 54,2017-08-18,170
+store,Магазин 54,2017-08-19,142
+store,Магазин 54,2017-08-20,189
+store,Магазин 54,2017-08-21,149
+store,Магазин 54,2017-08-22,196
+store,Магазин 54,2017-08-23,180
+store,Магазин 54,2017-08-24,117
+store,Магазин 54,2017-08-25,147
+store,Магазин 54,2017-08-26,138
+store,Магазин 54,2017-08-27,182
+store,Магазин 54,2017-08-28,136
+store,Магазин 54,2017-08-29,184
+store,Магазин 54,2017-08-30,177
+store,Магазин 54,2017-08-31,144

@@ -1,0 +1,79 @@
+# Тема "Retail: синій акцент", світлий і темний режими
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Manrope':https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+headingFontSizes = ["2.4rem", "1.6rem", "1.25rem", "1.05rem", "0.95rem", "0.85rem"]
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FC"
+codeBackgroundColor = "#EEF2FB"
+textColor = "#0B1530"
+linkColor = "#1D4ED8"
+borderColor = "#D6DEEF"
+greenColor = "#059669"
+redColor = "#DC2626"
+orangeColor = "#EA580C"
+yellowColor = "#D97706"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#5B6478"
+chartCategoricalColors = ["#1D4ED8", "#F59E0B", "#10B981", "#E11D48", "#0EA5E9", "#84CC16", "#64748B"]
+chartSequentialColors = ["#EFF6FF", "#DBEAFE", "#BFDBFE", "#93C5FD", "#60A5FA", "#3B82F6", "#2563EB", "#1D4ED8", "#1E40AF", "#1E3A8A"]
+dataframeBorderColor = "#D6DEEF"
+dataframeHeaderBackgroundColor = "#E4EAF8"
+dataframeHeaderTextColor = "#0B1530"
+
+[theme.dark]
+primaryColor = "#2563EB"
+backgroundColor = "#0A0F1E"
+secondaryBackgroundColor = "#131B31"
+codeBackgroundColor = "#131B31"
+textColor = "#E6ECF8"
+linkColor = "#93C5FD"
+borderColor = "#24304F"
+greenColor = "#34D399"
+redColor = "#F87171"
+orangeColor = "#FB923C"
+yellowColor = "#FBBF24"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = ["#60A5FA", "#FBBF24", "#34D399", "#FB7185", "#38BDF8", "#A3E635", "#94A3B8"]
+chartSequentialColors = ["#1E3A8A", "#1E40AF", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#BFDBFE", "#DBEAFE", "#EFF6FF"]
+dataframeBorderColor = "#24304F"
+dataframeHeaderBackgroundColor = "#131B31"
+dataframeHeaderTextColor = "#E6ECF8"
+
+[theme.light.sidebar]
+backgroundColor = "#F3F6FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B1530"
+borderColor = "#D6DEEF"
+primaryColor = "#1D4ED8"
+linkColor = "#1D4ED8"
+
+[theme.dark.sidebar]
+backgroundColor = "#060A15"
+secondaryBackgroundColor = "#131B31"
+textColor = "#E6ECF8"
+borderColor = "#24304F"
+primaryColor = "#2563EB"
+linkColor = "#93C5FD"
+
+[client]
+toolbarMode = "minimal"

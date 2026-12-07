@@ -1,0 +1,89 @@
+series,promo_elasticity
+family:AUTOMOTIVE,0.0294
+family:BABY CARE,0.0925
+family:BEAUTY,0.0895
+family:BEVERAGES,0.2332
+family:BOOKS,0.0000
+family:BREAD/BAKERY,0.0375
+family:CELEBRATION,0.1779
+family:CLEANING,0.1188
+family:DAIRY,0.0578
+family:DELI,0.0418
+family:EGGS,0.0453
+family:FROZEN FOODS,0.0293
+family:GROCERY I,0.3808
+family:GROCERY II,0.0123
+family:HARDWARE,0.0199
+family:HOME AND KITCHEN I,0.0586
+family:HOME AND KITCHEN II,0.1276
+family:HOME APPLIANCES,0.1586
+family:HOME CARE,0.7001
+family:LADIESWEAR,0.0762
+family:LAWN AND GARDEN,0.0439
+family:LINGERIE,0.0466
+"family:LIQUOR,WINE,BEER",0.4147
+family:MAGAZINES,0.0000
+family:MEATS,0.0329
+family:PERSONAL CARE,0.0533
+family:PET SUPPLIES,0.0550
+family:PLAYERS AND ELECTRONICS,0.0670
+family:POULTRY,0.0307
+family:PREPARED FOODS,0.0103
+family:PRODUCE,0.2140
+family:SCHOOL AND OFFICE SUPPLIES,0.2862
+family:SEAFOOD,0.0127
+store:Магазин 1,0.1323
+store:Магазин 10,0.0268
+store:Магазин 11,0.0392
+store:Магазин 12,0.4022
+store:Магазин 13,0.0207
+store:Магазин 14,0.0164
+store:Магазин 15,0.0147
+store:Магазин 16,0.0215
+store:Магазин 17,0.2137
+store:Магазин 18,0.5663
+store:Магазин 19,0.0202
+store:Магазин 2,0.0351
+store:Магазин 20,0.3933
+store:Магазин 21,0.9829
+store:Магазин 22,0.9043
+store:Магазин 23,0.0256
+store:Магазин 24,0.0226
+store:Магазин 25,0.7314
+store:Магазин 26,0.0504
+store:Магазин 27,0.0271
+store:Магазин 28,0.0560
+store:Магазин 29,0.6815
+store:Магазин 3,0.0133
+store:Магазин 30,0.0371
+store:Магазин 31,0.0290
+store:Магазин 32,0.0357
+store:Магазин 33,0.0402
+store:Магазин 34,0.0532
+store:Магазин 35,0.0846
+store:Магазин 36,0.0238
+store:Магазин 37,0.0277
+store:Магазин 38,0.0490
+store:Магазин 39,0.0453
+store:Магазин 4,0.0297
+store:Магазин 40,0.0299
+store:Магазин 41,0.0051
+store:Магазин 42,0.5879
+store:Магазин 43,0.3664
+store:Магазин 44,0.0323
+store:Магазин 45,0.0308
+store:Магазин 46,0.0099
+store:Магазин 47,0.0138
+store:Магазин 48,0.0167
+store:Магазин 49,0.0297
+store:Магазин 5,0.0240
+store:Магазин 50,0.0136
+store:Магазин 51,0.0150
+store:Магазин 52,1.2716
+store:Магазин 53,0.1159
+store:Магазин 54,0.0161
+store:Магазин 6,0.0129
+store:Магазин 7,0.0104
+store:Магазин 8,0.0298
+store:Магазин 9,0.0399
+total:Уся мережа,0.4290

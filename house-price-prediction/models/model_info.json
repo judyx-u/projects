@@ -1,0 +1,65 @@
+{
+  "best_model": "Ensemble(XGB+LGBM)",
+  "feature_names": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "rooms_per_person",
+    "bedroom_ratio",
+    "income_per_room",
+    "log_population",
+    "dist_la",
+    "dist_sf",
+    "dist_sd",
+    "dist_sj",
+    "dist_nearest_city",
+    "rot_45_x",
+    "rot_45_y"
+  ],
+  "metrics": {
+    "RandomForest": {
+      "model": "RandomForest",
+      "RMSE": 0.4332591697379587,
+      "MAE": 0.28262177809031264,
+      "R2": 0.8042055979316509,
+      "MAPE_%": 17.155057684766117,
+      "MedianAPE_%": 10.651458747815488,
+      "within_7%_share": 0.35318066157760813
+    },
+    "XGBoost": {
+      "model": "XGBoost",
+      "RMSE": 0.3928123407205212,
+      "MAE": 0.25556674452386374,
+      "R2": 0.8390559257895842,
+      "MAPE_%": 15.471363941408061,
+      "MedianAPE_%": 9.933978919915232,
+      "within_7%_share": 0.3643765903307888
+    },
+    "LightGBM": {
+      "model": "LightGBM",
+      "RMSE": 0.3933097656158822,
+      "MAE": 0.2549275968661458,
+      "R2": 0.8386480553124793,
+      "MAPE_%": 15.292187317968695,
+      "MedianAPE_%": 10.043152410366634,
+      "within_7%_share": 0.3847328244274809
+    },
+    "Ensemble(XGB+LGBM)": {
+      "model": "Ensemble(XGB+LGBM)",
+      "RMSE": 0.3892591533717243,
+      "MAE": 0.2519552762331156,
+      "R2": 0.8419543991163287,
+      "MAPE_%": 15.197014256096777,
+      "MedianAPE_%": 9.81132838070334,
+      "within_7%_share": 0.3755725190839695
+    }
+  },
+  "target_unit": "USD x100000",
+  "train_size": 15718,
+  "test_size": 3930
+}

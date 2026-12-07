@@ -1,0 +1,6 @@
+-r requirements-api.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+streamlit==1.66.0
+requests==2.34.2
+pytest==9.1.1
